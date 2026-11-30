@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { Analytics } from "@vercel/analytics/next";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 import { BetonHtml } from "@/components/BetonHtml";
@@ -33,6 +34,7 @@ export default function MainLayout({
       <Footer />
       {/* Vafrakökuborði: aðeins beton.is (þetta útlit), ekki admin.beton.is né rondva.com. */}
       <CookieBanner />
+      {process.env.VERCEL_ENV === "production" && <Analytics />}
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{
