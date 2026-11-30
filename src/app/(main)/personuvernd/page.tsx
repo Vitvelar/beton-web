@@ -116,7 +116,8 @@ const sections: Section[] = [
     n: "10",
     title: "Vafrakökur á beton.is",
     body: [
-      "Vefsíðan beton.is notar vafrakökur frá Google Tag Manager, Meta (Facebook) og Google Ads til að mæla árangur auglýsinga og greina notkun síðunnar. Þær eru ekki settar fyrr en þú samþykkir þær í vafrakökuborðanum. Veljir þú „Hafna“ er aðeins vistuð ein nauðsynleg kaka sem man valið þitt.",
+      "Vefsíðan beton.is notar Google Analytics 4 til að mæla umferð og notkun síðunnar, svo sem síðuflettingar, hvaðan heimsóknir berast og gerð tækis. Mælingin er aðeins virk eftir samþykki í vafrakökuborðanum. Vefurinn notar einnig Google Tag Manager, Meta (Facebook) og Google Ads til að mæla árangur auglýsinga samkvæmt vafrakökuvali þínu. Valið sjálft er vistað í nauðsynlegri köku og staðbundinni geymslu vafrans.",
+      "Google Analytics-gögn eru send til Google í sérstakri mælieign fyrir beton.is. Þau eru ekki tengd við aðgang eða skoðunargögn í stjórnborði Beton. Vercel Web Analytics mælir einnig almenna umferð án greiningarkaka. Mælingarnar tvær geta því sýnt ólíkar tölur.",
       "Valið gildir í 12 mánuði og því má breyta hvenær sem er með tenglinum „Vafrakökur“ neðst á síðunni. Stjórnborðið admin.beton.is og skoðunarappið nota engar markaðs- eða greiningarkökur.",
     ],
   },
@@ -145,7 +146,7 @@ export default function Personuvernd() {
                 .
               </p>
               <p className={`${metaLabel} mt-6`}>
-                Síðast uppfært: 21. október 2026
+                Síðast uppfært: 30. nóvember 2026
               </p>
             </div>
           </div>

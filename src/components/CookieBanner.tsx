@@ -83,7 +83,7 @@ export function CookieBanner() {
         }`}
       >
         <p className="m-0 text-sm leading-relaxed text-ink">
-          Við notum vafrakökur til að bæta síðuna og mæla árangur auglýsinga.{" "}
+          Við notum vafrakökur til að mæla umferð, bæta síðuna og mæla árangur auglýsinga.{" "}
           <Link href="/personuvernd" className="whitespace-nowrap text-navy underline underline-offset-4">
             Persónuvernd
           </Link>

@@ -45,6 +45,8 @@ export const BRANDS = {
     // honum liggja Meta pixel og Google Ads-taggið. Hleðst AÐEINS á
     // markaðssíðunni (src/app/(main)/layout.tsx), ekki á admin.beton.is.
     gtmId: "GTM-N9X9TKXF",
+    // Separate GA4 property 566266689; Ingvar has property-only Viewer access.
+    gaId: "G-3VELXG379E",
   },
   rondva: {
     name: "Rondva",

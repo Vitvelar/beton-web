@@ -4,6 +4,7 @@ import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 import { BetonHtml } from "@/components/BetonHtml";
 import { CookieBanner } from "@/components/CookieBanner";
+import { BetonAnalytics } from "@/components/BetonAnalytics";
 import { betonMetadata, betonLocalBusinessJsonLd } from "@/lib/beton-metadata";
 import { BRANDS } from "@/lib/brand";
 
@@ -35,6 +36,7 @@ export default function MainLayout({
       {/* Vafrakökuborði: aðeins beton.is (þetta útlit), ekki admin.beton.is né rondva.com. */}
       <CookieBanner />
       {process.env.VERCEL_ENV === "production" && <Analytics />}
+      {process.env.VERCEL_ENV === "production" && <BetonAnalytics />}
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{
